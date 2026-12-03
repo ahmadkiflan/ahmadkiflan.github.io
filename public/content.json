@@ -82,7 +82,12 @@
       "color": "blue",
       "year": "2026",
       "desc": "Website resmi Teater OASE, teater mahasiswa Prodi Sastra Arab UNS. Memuat profil dan pengurus, jadwal pentas dengan hitung mundur, galeri, blog, dan tautan pembelian tiket lewat TiketKampus.",
-      "stack": [],
+      "stack": [
+        "Tailwind CSS",
+        "Alpine JS",
+        "Laravel",
+        "Livewire"
+      ],
       "live": "https://oase.tiketkampus.id/",
       "repo": "",
       "draft": false
@@ -93,7 +98,12 @@
       "color": "lime",
       "year": "2026",
       "desc": "Website resmi GAPATRA, organisasi petani dan masyarakat pedesaan. Memuat profil, visi misi, struktur kepengurusan, program, berita, dokumen AD/ART, dan formulir pendaftaran anggota.",
-      "stack": [],
+      "stack": [
+        "Tailwind CSS",
+        "Alpine JS",
+        "Laravel",
+        "Livewire"
+      ],
       "live": "https://gapatra.org/",
       "repo": "",
       "draft": false
