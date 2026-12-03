@@ -77,7 +77,8 @@
         "MongoDB",
         "Express",
         "React",
-        "Node.js"
+        "Node.js",
+        "Next.js"
       ],
       "live": "https://tiketkampus.id",
       "repo": "",
