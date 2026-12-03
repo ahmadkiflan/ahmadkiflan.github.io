@@ -4,10 +4,10 @@
     "initial": "A",
     "role": "Fullstack Developer",
     "city": "Indonesia",
-    "email": "email@kamu.com",
-    "github": "https://github.com/ahmadkiflan",
-    "instagram": "https://instagram.com/username",
-    "linkedin": "https://linkedin.com/in/username",
+    "email": "ahmadkiflan2020@gmail.com",
+    "github": "",
+    "instagram": "https://instagram.com/ahmadkiflanw",
+    "linkedin": "",
     "status": "Terbuka untuk proyek & kolaborasi",
     "intro": "Fullstack developer dengan MERN stack. Saya membangun aplikasi web dari database sampai tampilan.",
     "about": [
@@ -15,26 +15,47 @@
       "Selain itu saya membuat website company profile, seperti situs Teater OASE dan GAPATRA."
     ],
     "stats": [
-      ["1", "produk utama: tiketkampus.id"],
-      ["MERN", "stack utama"],
-      ["2", "website company profile"]
+      [
+        "1",
+        "produk utama: tiketkampus.id"
+      ],
+      [
+        "MERN",
+        "stack utama"
+      ],
+      [
+        "2",
+        "website company profile"
+      ]
     ]
   },
   "skills": [
     {
       "group": "Frontend",
       "color": "pink",
-      "items": ["React", "JavaScript", "Tailwind CSS", "HTML & CSS"]
+      "items": [
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "HTML & CSS"
+      ]
     },
     {
       "group": "Backend",
       "color": "blue",
-      "items": ["Node.js", "Express", "MongoDB", "REST API"]
+      "items": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "REST API"
+      ]
     },
     {
       "group": "Tools",
       "color": "lime",
-      "items": ["Git & GitHub"]
+      "items": [
+        "Git & GitHub"
+      ]
     }
   ],
   "projects": [
@@ -44,7 +65,12 @@
       "color": "pink",
       "year": "2025",
       "desc": "Platform tiket event kampus. Pengunjung mencari dan menyaring event (lomba, seminar, workshop, konser, dan lainnya) lalu memesan tiket. Penyelenggara mengajukan event dan memantau pengajuannya.",
-      "stack": ["MongoDB", "Express", "React", "Node.js"],
+      "stack": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js"
+      ],
       "live": "https://tiketkampus.id",
       "repo": "",
       "draft": false
