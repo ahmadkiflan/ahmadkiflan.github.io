@@ -64,7 +64,7 @@
       "name": "tiketkampus.id",
       "kind": "Fullstack",
       "color": "pink",
-      "year": "2025",
+      "year": "2026",
       "desc": "Platform tiket event kampus. Pengunjung mencari dan menyaring event (lomba, seminar, workshop, konser, dan lainnya) lalu memesan tiket. Penyelenggara mengajukan event dan memantau pengajuannya.",
       "stack": [
         "MongoDB",
