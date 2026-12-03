@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* ---------- Warna: terang (bawaan) dan gelap ---------- */
+:root {
+  --bg: #fff4d6;
+  --surface: #ffffff;
+  --ink: #111111;
+  --on-ink: #ffffff;
+  --pink: #ff6b9d;
+  --blue: #5b8cff;
+  --lime: #b6f23a;
+  --yellow: #ffd23f;
+  --red: #ff4d4d;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17151f;
+    --surface: #262233;
+    --ink: #f4efe4;
+    --on-ink: #111111;
+    --pink: #ff7aa8;
+    --blue: #7aa2ff;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #17151f;
+  --surface: #262233;
+  --ink: #f4efe4;
+  --on-ink: #111111;
+  --pink: #ff7aa8;
+  --blue: #7aa2ff;
+  color-scheme: dark;
+}
+
+/* ---------- Token Tailwind: bg-pink, border-ink, shadow-brutal, dst. ---------- */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-on-ink: var(--on-ink);
+  --color-pink: var(--pink);
+  --color-blue: var(--blue);
+  --color-lime: var(--lime);
+  --color-yellow: var(--yellow);
+  --color-red: var(--red);
+
+  --font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, Menlo, monospace;
+
+  --shadow-brutal-xs: 2px 2px 0 var(--ink);
+  --shadow-brutal-sm: 4px 4px 0 var(--ink);
+  --shadow-brutal: 6px 6px 0 var(--ink);
+  --shadow-brutal-lg: 9px 9px 0 var(--ink);
+
+  --animate-slide: slide 28s linear infinite;
+}
+
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-bg font-display text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 4px solid var(--blue);
+    outline-offset: 3px;
+  }
+}

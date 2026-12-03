@@ -1,0 +1,114 @@
+{
+  "profile": {
+    "name": "Ahmad Kiflan Wafi",
+    "initial": "A",
+    "role": "Fullstack Developer",
+    "city": "Indonesia",
+    "email": "email@kamu.com",
+    "github": "https://github.com/username",
+    "instagram": "https://instagram.com/username",
+    "linkedin": "https://linkedin.com/in/username",
+    "status": "Terbuka untuk proyek & kolaborasi",
+    "intro": "Saya membangun aplikasi web dari database sampai tampilan, dari ide sampai bisa dipakai orang sungguhan.",
+    "about": [
+      "Saya fullstack developer yang sudah merilis 3 project besar, salah satunya tiketkampus.id, platform tiket untuk event kampus.",
+      "Saya suka mengerjakan produk dari nol: merancang database, menulis API, lalu membuat antarmuka yang enak dipakai."
+    ],
+    "stats": [
+      [
+        "3",
+        "project besar sudah rilis"
+      ],
+      [
+        "Full",
+        "stack: frontend sampai server"
+      ],
+      [
+        "1",
+        "produk dipakai pengguna nyata"
+      ]
+    ]
+  },
+  "skills": [
+    {
+      "group": "Frontend",
+      "color": "pink",
+      "items": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Tailwind CSS",
+        "HTML & CSS"
+      ]
+    },
+    {
+      "group": "Backend",
+      "color": "blue",
+      "items": [
+        "Node.js",
+        "Express",
+        "REST API",
+        "PostgreSQL",
+        "MySQL"
+      ]
+    },
+    {
+      "group": "Tools",
+      "color": "lime",
+      "items": [
+        "Git & GitHub",
+        "Docker",
+        "Linux",
+        "Figma",
+        "Postman"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "tiketkampus.id",
+      "kind": "Fullstack",
+      "color": "pink",
+      "year": "2025",
+      "desc": "Platform tiket event kampus: penyelenggara membuat event, mahasiswa membeli tiket dan masuk dengan kode tiket.",
+      "stack": [
+        "React",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "live": "https://tiketkampus.id",
+      "repo": "",
+      "draft": false
+    },
+    {
+      "name": "Project Kedua",
+      "kind": "Fullstack",
+      "color": "blue",
+      "year": "2025",
+      "desc": "Ganti dengan deskripsi singkat project keduamu: masalah yang diselesaikan dan siapa penggunanya.",
+      "stack": [
+        "React",
+        "Express",
+        "MySQL"
+      ],
+      "live": "",
+      "repo": "https://github.com/username/project-kedua",
+      "draft": true
+    },
+    {
+      "name": "Project Ketiga",
+      "kind": "Backend",
+      "color": "lime",
+      "year": "2024",
+      "desc": "Ganti dengan deskripsi project ketigamu. Sebutkan hasil yang bisa diukur jika ada.",
+      "stack": [
+        "Node.js",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "live": "",
+      "repo": "https://github.com/username/project-ketiga",
+      "draft": true
+    }
+  ]
+}
