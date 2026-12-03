@@ -62,7 +62,8 @@
       "group": "Programming",
       "color": "blue",
       "items": [
-        "Javascript & PHP"
+        "Javascript",
+        "PHP"
       ]
     }
   ],
