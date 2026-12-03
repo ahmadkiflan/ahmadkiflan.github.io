@@ -5,7 +5,7 @@
     "role": "Fullstack Developer",
     "city": "Indonesia",
     "email": "ahmadkiflan2020@gmail.com",
-    "github": "https://github.com/ahmadkiflan",
+    "github": "",
     "instagram": "https://instagram.com/ahmadkiflanw",
     "linkedin": "",
     "status": "Terbuka untuk proyek & kolaborasi",
@@ -57,9 +57,6 @@
       "color": "lime",
       "items": [
         "Git & GitHub",
-        "Docker",
-        "Linux",
-        "Figma",
         "Postman"
       ]
     }
@@ -85,7 +82,7 @@
       "kind": "Fullstack",
       "color": "blue",
       "year": "2025",
-      "desc": "Ganti dengan deskripsi singkat project keduamu: masalah yang diselesaikan dan siapa penggunanya.",
+      "desc": "",
       "stack": [
         "React",
         "Express",
@@ -100,7 +97,7 @@
       "kind": "Backend",
       "color": "lime",
       "year": "2024",
-      "desc": "Ganti dengan deskripsi project ketigamu. Sebutkan hasil yang bisa diukur jika ada.",
+      "desc": "",
       "stack": [
         "Node.js",
         "Docker",
