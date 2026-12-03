@@ -57,6 +57,13 @@
       "items": [
         "Git & GitHub"
       ]
+    },
+    {
+      "group": "Programming",
+      "color": "blue",
+      "items": [
+        "Javascript & PHP"
+      ]
     }
   ],
   "projects": [
