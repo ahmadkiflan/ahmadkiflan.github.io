@@ -40,7 +40,9 @@
         "Tailwind CSS",
         "TypeScript",
         "Next.js",
-        "HTML & CSS"
+        "HTML & CSS",
+        "Alpine JS",
+        "Livewire"
       ]
     },
     {
@@ -50,7 +52,9 @@
         "Node.js",
         "Express",
         "MongoDB",
-        "REST API"
+        "REST API",
+        "PHP",
+        "Laravel"
       ]
     },
     {
@@ -58,7 +62,10 @@
       "color": "lime",
       "items": [
         "Git & GitHub",
-        "Visual Studio Code"
+        "Postman",
+        "Visual Studio Code",
+        "npm",
+        "Vercel"
       ]
     },
     {
