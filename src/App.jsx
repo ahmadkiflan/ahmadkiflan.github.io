@@ -6,6 +6,7 @@ import Marquee from './components/Marquee.jsx'
 import About from './components/About.jsx'
 import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
+import GitHubActivity from './components/GitHubActivity.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 
@@ -35,6 +36,7 @@ export default function App() {
         <About profile={profile} />
         <Skills skills={skills} />
         <Projects projects={projects} />
+        <GitHubActivity profile={profile} />
         <Contact profile={profile} />
       </main>
       <Footer name={profile.name} />

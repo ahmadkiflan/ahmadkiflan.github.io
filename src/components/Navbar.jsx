@@ -2,6 +2,7 @@ const links = [
   { label: 'About', href: '#about', hideOnMobile: true },
   { label: 'Skills', href: '#skills', hideOnMobile: true },
   { label: 'Projects', href: '#projects', hideOnMobile: true },
+  { label: 'GitHub', href: '#github', hideOnMobile: true },
   { label: 'Contact', href: '#contact' },
 ]
 
