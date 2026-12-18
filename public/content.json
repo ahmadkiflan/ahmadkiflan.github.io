@@ -58,7 +58,9 @@
       "color": "lime",
       "items": [
         "Git & GitHub",
-        "Visual Studio Code"
+        "Visual Studio Code",
+        "Vercel",
+        "Postman"
       ]
     },
     {
