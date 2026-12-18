@@ -8,16 +8,16 @@
     "github": "",
     "instagram": "https://instagram.com/ahmadkiflanw",
     "linkedin": "",
-    "status": "Terbuka untuk proyek & kolaborasi",
-    "intro": "Fullstack developer dengan MERN stack dan Next.js. Saya membangun aplikasi web dari database sampai tampilan.",
+    "status": "Open to projects & collaboration",
+    "intro": "Fullstack developer working with the MERN stack and Next.js. I build web applications from the database to the interface.",
     "about": [
-      "Saya fullstack developer dengan fokus MERN stack dan Next.js. Project utama saya adalah tiketkampus.id, platform tiket event kampus.",
-      "Selain itu saya membuat website company profile, seperti situs Teater OASE dan GAPATRA."
+      "I'm a fullstack developer focused on the MERN stack and Next.js. My main project is tiketkampus.id, a ticketing platform for campus events.",
+      "I also build company profile websites, such as the sites for Teater OASE and GAPATRA."
     ],
     "stats": [
       [
         "1",
-        "produk utama: tiketkampus.id"
+        "main product: tiketkampus.id"
       ],
       [
         "MERN",
@@ -25,7 +25,7 @@
       ],
       [
         "2",
-        "website company profile"
+        "company profile websites"
       ]
     ],
     "photo": "photo.jpg?v=1797622304720"
@@ -75,7 +75,7 @@
       "kind": "Event & Ticketing",
       "color": "pink",
       "year": "2026",
-      "desc": "Platform tiket event kampus. Pengunjung mencari dan menyaring event (lomba, seminar, workshop, konser, dan lainnya) lalu memesan tiket. Penyelenggara mengajukan event dan memantau pengajuannya.",
+      "desc": "A ticketing platform for campus events. Visitors search and filter events (competitions, seminars, workshops, concerts, and more) and then book tickets. Organizers submit events and track the status of their submissions.",
       "stack": [
         "MongoDB",
         "Express",
@@ -92,7 +92,7 @@
       "kind": "Company Profile",
       "color": "blue",
       "year": "2026",
-      "desc": "Website resmi Teater OASE, teater mahasiswa Prodi Sastra Arab UNS. Memuat profil dan pengurus, jadwal pentas dengan hitung mundur, galeri, blog, dan tautan pembelian tiket lewat TiketKampus.",
+      "desc": "Official website of Teater OASE, the student theater of the Arabic Literature Study Program at UNS. It features the team profile, the performance schedule with a countdown, a gallery, a blog, and a link to buy tickets through TiketKampus.",
       "stack": [
         "Tailwind CSS",
         "Alpine JS",
@@ -108,7 +108,7 @@
       "kind": "Company Profile",
       "color": "lime",
       "year": "2026",
-      "desc": "Website resmi GAPATRA, organisasi petani dan masyarakat pedesaan. Memuat profil, visi misi, struktur kepengurusan, program, berita, dokumen AD/ART, dan formulir pendaftaran anggota.",
+      "desc": "Official website of GAPATRA, an organization for farmers and rural communities. It includes the organization profile, vision and mission, leadership structure, programs, news, organizational documents such as the bylaws (AD/ART), and a member registration form.",
       "stack": [
         "Tailwind CSS",
         "Alpine JS",
