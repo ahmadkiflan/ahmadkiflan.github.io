@@ -3,15 +3,69 @@
    Nama yang belum terdaftar tetap tampil dengan ikon kode umum. */
 
 import {
-  SiAndroid, SiAxios, SiBootstrap, SiCloudflare, SiCss, SiDart, SiDjango, SiDocker, SiExpress, SiFigma,
-  SiFirebase, SiFlutter, SiGit, SiGithub, SiGo, SiGraphql, SiHtml5, SiJavascript, SiJest, SiJquery,
-  SiJsonwebtokens, SiKotlin, SiLaravel, SiLinux, SiMongodb, SiMongoose, SiMui, SiMysql, SiNestjs, SiNetlify,
-  SiNextdotjs, SiNginx, SiNodedotjs, SiNpm, SiPhp, SiPnpm, SiPostgresql, SiPostman, SiPrettier, SiPrisma,
-  SiPython, SiReact, SiRedis, SiRedux, SiSass, SiShadcnui, SiSocketdotio, SiStripe, SiSupabase,
-  SiTailwindcss, SiTypescript, SiUbuntu, SiVercel, SiVite, SiVitest, SiVuedotjs, SiWebpack, SiWordpress, SiYarn,
-} from 'react-icons/si'
-import { FaCode } from 'react-icons/fa'
-import { MdApi } from 'react-icons/md'
+  SiAndroid,
+  SiAxios,
+  SiBootstrap,
+  SiCloudflare,
+  SiCss,
+  SiDart,
+  SiDjango,
+  SiDocker,
+  SiExpress,
+  SiFigma,
+  SiFirebase,
+  SiFlutter,
+  SiGit,
+  SiGithub,
+  SiGo,
+  SiGraphql,
+  SiHtml5,
+  SiJavascript,
+  SiJest,
+  SiJquery,
+  SiJsonwebtokens,
+  SiKotlin,
+  SiLaravel,
+  SiLinux,
+  SiMongodb,
+  SiMongoose,
+  SiMui,
+  SiMysql,
+  SiNestjs,
+  SiNetlify,
+  SiNextdotjs,
+  SiNginx,
+  SiNodedotjs,
+  SiNpm,
+  SiPhp,
+  SiPnpm,
+  SiPostgresql,
+  SiPostman,
+  SiPrettier,
+  SiPrisma,
+  SiPython,
+  SiReact,
+  SiRedis,
+  SiRedux,
+  SiSass,
+  SiShadcnui,
+  SiSocketdotio,
+  SiStripe,
+  SiSupabase,
+  SiTailwindcss,
+  SiTypescript,
+  SiUbuntu,
+  SiVercel,
+  SiVite,
+  SiVitest,
+  SiVuedotjs,
+  SiWebpack,
+  SiWordpress,
+  SiYarn,
+} from 'react-icons/si';
+import {FaCode} from 'react-icons/fa';
+import {VscVscode} from 'react-icons/vsc';
+import {MdApi} from 'react-icons/md';
 
 // [komponen ikon, warna merek]
 const ICONS = {
@@ -74,26 +128,50 @@ const ICONS = {
   dart: [SiDart, '#0175C2'],
   kotlin: [SiKotlin, '#7F52FF'],
   go: [SiGo, '#00ADD8'],
+  vscode: [VscVscode, '#007ACC'],
   restapi: [MdApi, '#111111'],
-}
+};
 
 // Penulisan lain untuk skill yang sama (setelah dibersihkan: huruf kecil, tanpa simbol).
 const ALIASES = {
-  reactjs: 'react', next: 'nextjs', node: 'nodejs', expressjs: 'express', mongo: 'mongodb',
-  js: 'javascript', ts: 'typescript', tailwind: 'tailwindcss', html5: 'html', htmlcss: 'html', css3: 'css',
-  gitgithub: 'git', postgres: 'postgresql', vuejs: 'vue', golang: 'go', socketio: 'socketio',
-  api: 'restapi', restfulapi: 'restapi', apis: 'restapi', shadcnui: 'shadcn', materialui: 'mui', jsonwebtoken: 'jwt',
-}
+  reactjs: 'react',
+  next: 'nextjs',
+  node: 'nodejs',
+  expressjs: 'express',
+  mongo: 'mongodb',
+  js: 'javascript',
+  ts: 'typescript',
+  tailwind: 'tailwindcss',
+  html5: 'html',
+  htmlcss: 'html',
+  css3: 'css',
+  gitgithub: 'git',
+  postgres: 'postgresql',
+  vuejs: 'vue',
+  golang: 'go',
+  socketio: 'socketio',
+  visualstudiocode: 'vscode',
+  code: 'vscode',
+  api: 'restapi',
+  restfulapi: 'restapi',
+  apis: 'restapi',
+  shadcnui: 'shadcn',
+  materialui: 'mui',
+  jsonwebtoken: 'jwt',
+};
 
-const clean = (name) => name.toLowerCase().replace(/[^a-z0-9]/g, '')
+const clean = (name) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
 
 /** Ikon untuk satu nama skill, dalam kotak putih bergaris supaya terbaca di tema gelap. */
-export function SkillIcon({ name }) {
-  const key = clean(name)
-  const [Icon, color] = ICONS[ALIASES[key] ?? key] ?? [FaCode, '#111111']
+export function SkillIcon({name}) {
+  const key = clean(name);
+  const [Icon, color] = ICONS[ALIASES[key] ?? key] ?? [FaCode, '#111111'];
   return (
-    <span className="grid size-7 shrink-0 place-items-center border-2 border-ink bg-white" aria-hidden="true">
+    <span
+      className='grid size-7 shrink-0 place-items-center border-2 border-ink bg-white'
+      aria-hidden='true'
+    >
       <Icon size={16} color={color} />
     </span>
-  )
+  );
 }
