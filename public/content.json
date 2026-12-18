@@ -40,7 +40,9 @@
         "Tailwind CSS",
         "TypeScript",
         "Next.js",
-        "HTML & CSS"
+        "HTML & CSS",
+        "Alpine JS",
+        "Livewire"
       ]
     },
     {
@@ -51,7 +53,8 @@
         "Express",
         "MongoDB",
         "REST API",
-        "PHP"
+        "PHP",
+        "Laravel"
       ]
     },
     {
