@@ -57,7 +57,8 @@
       "group": "Tools",
       "color": "lime",
       "items": [
-        "Git & GitHub"
+        "Git & GitHub",
+        "Visual Studio Code"
       ]
     },
     {
