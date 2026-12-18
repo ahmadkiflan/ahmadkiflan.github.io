@@ -13,8 +13,16 @@ function IdCard({ profile }) {
   ]
   return (
     <Card className="max-w-sm rotate-2 bg-blue! text-black" aria-label="Kartu identitas">
-      <div className="mb-3.5 grid aspect-square place-items-center border-3 border-black bg-yellow text-8xl font-bold">
-        {profile.initial}
+      <div className="mb-3.5 grid aspect-square place-items-center overflow-hidden border-3 border-black bg-yellow text-8xl font-bold">
+        {profile.photo ? (
+          <img
+            src={profile.photo}
+            alt={`Foto ${profile.name}`}
+            className="size-full object-cover"
+          />
+        ) : (
+          profile.initial
+        )}
       </div>
       <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 font-mono text-sm">
         {rows.map(([label, value]) => (
