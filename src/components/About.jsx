@@ -2,7 +2,7 @@ import {Card, Section} from './ui.jsx';
 
 export default function About({profile}) {
   return (
-    <Section id='about' title='About' note='// who I am'>
+    <Section id='about' title='About'>
       <div className='grid gap-6 md:grid-cols-[1.5fr_1fr]'>
         <Card className='grid min-w-0 content-start gap-3.5'>
           {profile.about.map((paragraph) => (

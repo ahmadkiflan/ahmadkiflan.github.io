@@ -3,7 +3,7 @@ import {bgClass} from '../lib/colors.js';
 
 export default function Skills({skills}) {
   return (
-    <Section id='skills' title='Skills' note='// what I use'>
+    <Section id='skills' title='Skills'>
       <div className='grid gap-6 md:grid-cols-3'>
         {skills.map((group) => (
           <Card key={group.group} className='min-w-0 p-0'>

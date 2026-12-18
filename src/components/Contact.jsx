@@ -15,7 +15,7 @@ export default function Contact({profile}) {
   }
 
   return (
-    <Section id='contact' title='Contact' note="// let's talk">
+    <Section id='contact' title='Contact'>
       <Card className='bg-lime! text-black'>
         <h3 className='mb-4 text-[clamp(2rem,6vw,4rem)] leading-none font-bold'>
           Got an idea? Let's build it.
