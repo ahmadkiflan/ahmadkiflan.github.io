@@ -85,7 +85,8 @@
         "Express",
         "React",
         "Node.js",
-        "Next.js"
+        "Next.js",
+        "TypeScript"
       ],
       "live": "https://tiketkampus.id",
       "repo": "",
