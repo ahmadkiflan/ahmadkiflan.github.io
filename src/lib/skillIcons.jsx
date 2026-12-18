@@ -3,6 +3,7 @@
    Nama yang belum terdaftar tetap tampil dengan ikon kode umum. */
 
 import {
+  SiAlpinedotjs,
   SiAndroid,
   SiAxios,
   SiBootstrap,
@@ -27,6 +28,7 @@ import {
   SiKotlin,
   SiLaravel,
   SiLinux,
+  SiLivewire,
   SiMongodb,
   SiMongoose,
   SiMui,
@@ -128,6 +130,8 @@ const ICONS = {
   dart: [SiDart, '#0175C2'],
   kotlin: [SiKotlin, '#7F52FF'],
   go: [SiGo, '#00ADD8'],
+  alpinejs: [SiAlpinedotjs, '#77C1D2'],
+  livewire: [SiLivewire, '#FB70A9'],
   vscode: [VscVscode, '#007ACC'],
   restapi: [MdApi, '#111111'],
 };
@@ -150,6 +154,7 @@ const ALIASES = {
   vuejs: 'vue',
   golang: 'go',
   socketio: 'socketio',
+  alpine: 'alpinejs',
   visualstudiocode: 'vscode',
   code: 'vscode',
   api: 'restapi',
