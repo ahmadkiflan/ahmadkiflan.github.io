@@ -14,12 +14,12 @@ export default function App() {
   const { dark, toggleTheme } = useTheme()
 
   if (status === 'loading') {
-    return <p className="p-8 font-mono">Memuat…</p>
+    return <p className="p-8 font-mono">Loading…</p>
   }
   if (status === 'error') {
     return (
       <p className="p-8 font-mono">
-        Gagal memuat content.json ({error}). Pastikan file itu ada di folder public.
+        Failed to load content.json ({error}). Make sure the file exists in the public folder.
       </p>
     )
   }

@@ -7,17 +7,17 @@ function Highlight({ color, children }) {
 
 function IdCard({ profile }) {
   const rows = [
-    ['Nama', profile.name],
-    ['Peran', profile.role],
-    ['Lokasi', profile.city],
+    ['Name', profile.name],
+    ['Role', profile.role],
+    ['Location', profile.city],
   ]
   return (
-    <Card className="max-w-sm rotate-2 bg-blue! text-black" aria-label="Kartu identitas">
+    <Card className="max-w-sm rotate-2 bg-blue! text-black" aria-label="ID card">
       <div className="mb-3.5 grid aspect-square place-items-center overflow-hidden border-3 border-black bg-yellow text-8xl font-bold">
         {profile.photo ? (
           <img
             src={profile.photo}
-            alt={`Foto ${profile.name}`}
+            alt={`Photo of ${profile.name}`}
             className="size-full object-cover"
           />
         ) : (
@@ -45,18 +45,18 @@ export default function Hero({ profile }) {
         </span>
 
         <h1 className="my-5 text-[clamp(2.6rem,8vw,5.6rem)] leading-[1.02] font-bold tracking-tight text-balance">
-          Halo, saya <Highlight color="bg-pink">{profile.name}</Highlight>. Saya bikin{' '}
-          <Highlight color="bg-blue">web yang jalan</Highlight>.
+          Hi, I'm <Highlight color="bg-pink">{profile.name}</Highlight>. I build{' '}
+          <Highlight color="bg-blue">web apps that work</Highlight>.
         </h1>
 
         <p className="max-w-[52ch] text-lg">{profile.intro}</p>
 
         <div className="mt-7 flex flex-wrap gap-3.5">
-          <Button as="a" href="#projects">Lihat project</Button>
+          <Button as="a" href="#projects">View projects</Button>
           <Button as="a" href={profile.github} target="_blank" rel="noopener noreferrer" color="pink">
             GitHub ↗
           </Button>
-          <Button as="a" href="#contact" color="white">Hubungi saya</Button>
+          <Button as="a" href="#contact" color="white">Contact me</Button>
         </div>
       </div>
 

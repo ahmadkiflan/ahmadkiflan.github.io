@@ -10,22 +10,22 @@ export default function Contact({ profile }) {
       setCopied(true)
       setTimeout(() => setCopied(false), 1800)
     } catch {
-      // Clipboard bisa ditolak browser; email tetap terlihat dan bisa disalin manual.
+      // The browser may refuse clipboard access; the email stays visible to copy by hand.
     }
   }
 
   return (
-    <Section id="contact" title="Kontak" note="// ayo ngobrol">
+    <Section id="contact" title="Contact" note="// let's talk">
       <Card className="bg-lime! text-black">
-        <h3 className="mb-4 text-[clamp(2rem,6vw,4rem)] leading-none font-bold">Punya ide? Ayo bikin.</h3>
-        <p>Kirim kabar kalau mau ngobrol soal project, kerja sama, atau sekadar tanya-tanya soal stack.</p>
+        <h3 className="mb-4 text-[clamp(2rem,6vw,4rem)] leading-none font-bold">Got an idea? Let's build it.</h3>
+        <p>Get in touch about a project, a collaboration, or just to talk about the stack.</p>
 
         <div className="mt-5 flex flex-wrap items-center gap-3">
           <code className="border-3 border-black bg-white px-3 py-2 font-mono font-bold break-all">
             {profile.email}
           </code>
           <Button color="white" onClick={copyEmail}>
-            {copied ? 'Tersalin ✓' : 'Salin email'}
+            {copied ? 'Copied ✓' : 'Copy email'}
           </Button>
         </div>
 

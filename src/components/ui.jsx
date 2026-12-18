@@ -2,6 +2,7 @@
    Gaya khasnya: border tebal 3px, bayangan keras tanpa blur, warna flat. */
 
 import { bgClass } from '../lib/colors.js'
+import { SkillIcon } from '../lib/skillIcons.jsx'
 
 const buttonBase =
   'inline-block cursor-pointer border-3 border-ink px-4 py-2 text-center font-bold text-black ' +
@@ -23,6 +24,16 @@ export function Chip({ children }) {
   return (
     <span className="border-2 border-ink bg-bg px-2.5 py-0.5 font-mono text-sm font-bold">
       {children}
+    </span>
+  )
+}
+
+/** Chip dengan ikon teknologi di sisi kiri. */
+export function SkillChip({ name }) {
+  return (
+    <span className="inline-flex items-center gap-2 border-2 border-ink bg-bg py-0.5 pr-2.5 pl-0.5 font-mono text-sm font-bold">
+      <SkillIcon name={name} />
+      {name}
     </span>
   )
 }

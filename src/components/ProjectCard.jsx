@@ -1,4 +1,4 @@
-import { Button, Card, Chip } from './ui.jsx'
+import { Button, Card, SkillChip } from './ui.jsx'
 import { bgClass } from '../lib/colors.js'
 
 export default function ProjectCard({ project }) {
@@ -17,21 +17,21 @@ export default function ProjectCard({ project }) {
 
         <div className="flex flex-wrap gap-2">
           {stack.map((tech) => (
-            <Chip key={tech}>{tech}</Chip>
+            <SkillChip key={tech} name={tech} />
           ))}
         </div>
 
-        {draft && <p className="font-mono text-xs opacity-75">// contoh isi, ganti lewat halaman admin</p>}
+        {draft && <p className="font-mono text-xs opacity-75">// sample content, edit it from the admin page</p>}
 
         <div className="mt-auto flex flex-wrap gap-2.5 pt-2">
           {live && (
             <Button as="a" href={live} target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 text-sm">
-              Buka situs ↗
+              Visit site ↗
             </Button>
           )}
           {repo && (
             <Button as="a" href={repo} target="_blank" rel="noopener noreferrer" color="white" className="px-3 py-1.5 text-sm">
-              Kode ↗
+              Code ↗
             </Button>
           )}
         </div>
